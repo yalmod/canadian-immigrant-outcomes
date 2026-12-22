@@ -12,5 +12,4 @@ Conclusions are made by applying **multiple linear regression analysis** and **d
 
 ## Project links
 * [Project paper](Yasmine%20Al-Mahood_SOC252_Data%20Analysis.pdf)
-* [Guidelines](Data%20Analysis%20Project%20Guidelines_Winter%202025.pdf)
 * [Stata Do file](soc252analysis.do)
